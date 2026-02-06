@@ -1,16 +1,20 @@
-## Hi there 👋
+# OWNS: O Conto do Hexapoda
+## Bem Vindo ao Jogo "Owns"!
 
-<!--
-**ownsgame/ownsgame** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Jogue em: https://ownsgame.github.io
 
-Here are some ideas to get you started:
+Aqui você vive o dilema do Guerreiro Own em sua jornada para reuperar os Fragmentos da Glória e se tornar o Hexapoda
+<img src="ownsgame.github.io/Sprites/IU/telaInicial/3.svg">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Conteúdo Dísponivel
+## Capítulo 1:
+
+<img src="ownsgame.github.io/Sprites/Places/Colina-Dancante.svg">
+ Enfrente a tirania do Rei Woody e recupere o Fragmento da Natureza.
+
+ ## Capítulo 2:
+
+<img src="ownsgame.github.io/Sprites/Places/Templo-Fogo.svg">
+Conheça o povo rival de Hellas, encare aa esfinge e enfrente o Ciclope Gigante Polifemo
+
+<b>Samuel Soares 2025-2026</b> - Projeto Pessoal
